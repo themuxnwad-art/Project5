@@ -1,0 +1,12 @@
+# อนุญาตให้อัปโหลดไฟล์ได้ถึง 10 MB ต่อโครงงาน (XAMPP ใช้ mod_php)
+<IfModule mod_php.c>
+  php_value upload_max_filesize 12M
+  php_value post_max_size 14M
+  php_value max_file_uploads 30
+</IfModule>
+<IfModule mod_php7.c>
+  php_value upload_max_filesize 12M
+  php_value post_max_size 14M
+  php_value max_file_uploads 30
+</IfModule>
+DirectoryIndex index.php
